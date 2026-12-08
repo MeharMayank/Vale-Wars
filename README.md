@@ -46,7 +46,7 @@ Plain HTML, CSS and JavaScript on a 2D canvas, with no game engine or framework.
 
 ## Source code
 
-The code is in a private repository. If you're a recruiter or reviewer and would like to see it, get in touch and I'll share access.
+The code is in a private repository. If you're interested and would like to see it, get in touch and I'll share access.
 
 ## Credits
 
