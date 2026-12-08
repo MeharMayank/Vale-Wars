@@ -4,6 +4,8 @@ A storybook strategy game that runs in the browser. Raise an army, hold the line
 
 **[Play Vale Wars in your browser](https://valewars.netlify.app/)**
 
+Best played on a desktop or laptop.
+
 [![Vale Wars title screen](screenshots/title.jpg)](https://valewars.netlify.app/)
 
 ## The game
