@@ -2,7 +2,9 @@
 
 A storybook strategy game that runs in the browser. Raise an army, hold the line and lead the Vale's banners across eleven kingdoms, on land and at sea.
 
-![Vale Wars title screen](screenshots/title.jpg)
+**[Play Vale Wars in your browser](https://valewars.netlify.app/)**
+
+[![Vale Wars title screen](screenshots/title.jpg)](https://valewars.netlify.app/)
 
 ## The game
 
